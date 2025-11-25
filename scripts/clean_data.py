@@ -23,7 +23,9 @@ df.columns = (
 df.drop_duplicates(inplace=True)
 
 # Fill missing values
-df.fillna(method="ffill", inplace=True)
+# df.fillna(method="ffill", inplace=True)
+df.ffill(inplace=True)
+
 
 # Export to Parquet
 df.to_parquet(OUTPUT_FILE)
